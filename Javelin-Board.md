@@ -1,1 +1,1 @@
-![Javelin Board](https://github.com/FarhanHyder/PooledHouse/blob/master/docs/JavelinExperimentBoard.pdf)
+![Javelin Board](https://github.com/FarhanHyder/PooledHouse/blob/master/docs/JavelinExperimentBoard.png)
