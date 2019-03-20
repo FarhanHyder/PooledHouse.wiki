@@ -2,8 +2,7 @@
 
 ## **Name & Picture**
 Matthew
-![image of beer nerd]
-(https://media.gettyimages.com/photos/smiling-caucasian-bartender-serving-beer-at-bar-picture-id672161471)
+![image of beer nerd](https://media.gettyimages.com/photos/smiling-caucasian-bartender-serving-beer-at-bar-picture-id672161471)
 
 ## **Behaviors**
 * Enjoys drinking craft beer on days off
