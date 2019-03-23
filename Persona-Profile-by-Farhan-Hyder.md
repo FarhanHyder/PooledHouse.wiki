@@ -1,10 +1,10 @@
 # Mihan Sarker
-![image of a random south asian dude](https://github.com/FarhanHyder/csc473-web-design/blob/master/Files/random-asian-guy.png)
+![image of a random South Asian guy](https://github.com/FarhanHyder/csc473-web-design/blob/master/Files/random-asian-guy.png)
 
 ## Behaviors
-- hard-working
-- always prefers the option that is time efficient
-- loves to go to gym but can hardly manage time to do so
+- Hard-working
+- Always prefers the option that is time efficient
+- Loves to go to the gym but can hardly manage time to do so
 
 ## Facts & Demographics
 - 23 years old single with 1 kid
@@ -16,5 +16,5 @@
 
 ## Needs & Goals
 - Find a job with better pay in either Queens or Manhattan
-- Go to gym more often
+- Go to the gym more often
 - Eat healthier
