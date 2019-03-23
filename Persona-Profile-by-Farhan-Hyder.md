@@ -1,0 +1,20 @@
+# Mihan Sarker
+![image of a random south asian dude](https://github.com/FarhanHyder/csc473-web-design/blob/master/Files/random-asian-guy.png)
+
+## Behaviors
+- hard-working
+- always prefers the option that is time efficient
+- loves to go to gym but can hardly manage time to do so
+
+## Facts & Demographics
+- 23 years old single with 1 kid
+- Full-time student + Full-time worker
+- Lives in College Point, Queens
+- Works in Park Slope, Brooklyn
+- Goes to school in Harlem, Manhattan
+- Yearly income $50k 
+
+## Needs & Goals
+- Find a job with better pay in either Queens or Manhattan
+- Go to gym more often
+- Eat healthier
