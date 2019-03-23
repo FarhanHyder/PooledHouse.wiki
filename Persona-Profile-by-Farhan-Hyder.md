@@ -1,5 +1,5 @@
 # Mihan Sarker
-![image of a random South Asian guy](https://github.com/FarhanHyder/csc473-web-design/blob/master/Files/random-asian-guy.png)
+![image of a random South Asian guy](https://farhanhyder.github.io/img/samples/random-asian-guy.png)
 
 ## Behaviors
 - Hard-working
@@ -18,3 +18,4 @@
 - Find a job with better pay in either Queens or Manhattan
 - Go to the gym more often
 - Eat healthier
+
