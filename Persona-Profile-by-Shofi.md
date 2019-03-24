@@ -10,7 +10,8 @@
 - 35 years old man
 - Lives with his family of one daughter and his wife in Astoria, Queens, NY
 - Came to the USA as an immigrant decades ago
-- Works as a busboy with experience of over a decade
+- Works as a busboy in Soho in Balthazar
+- Decade of experience of working in restaurants as busboy, barista, and food runner
 ### Needs and Goals
 - Requires two days off: one on Friday to say his Friday prayer and on Sunday to give time to his family
 - Always in search for a place where a better tips will be generated
