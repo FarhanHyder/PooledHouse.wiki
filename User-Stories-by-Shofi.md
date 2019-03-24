@@ -7,15 +7,15 @@
 | Barback | Registered user of the site who helps bartender in a restaurant |
 | Waiter | Registered user of the site who takes orders and serves guests in a restaurant |
 | Food Runner | Registered user of the site who delivers foods to guests table in a restaurant |
-| Busboy | Registered user of the site who helps waiter serving guest in a restaurant |
+| Busboy | Registered user of the site who helps waiter in serving guest in a restaurant |
 
 ### User Stories
 1. As a guest user of the site, I should be able to see what data is available on the site without really accessing the data so that I can determine if I should be a registered user of the site.
 2. As a guest user of the site, I can access the sign up page so that I can have privileged access to data.
 3. As a bartender, I should be able to see what other bartenders are making in tips in other restaurants so that I can make sure that I am working in the right place.
-4. As a bartender, I can what places are hiring right now so that I can change my job.
+4. As a bartender, I can see what places are hiring right now so that I can change my workplace.
 5. As a barback, I should be able to see what other barbacks are making in tips in other restaurants so that I can make sure I am working in the right place.
-6. As a barback, I can see what shifts are good shifts earning-wise so that I can decide on good shift. 
+6. As a barback, I can see what shifts are good shifts earning-wise so that I can decide on good shifts to work.
 7. As a waiter, I should be able to see what other waiters are making in tips in other restaurants so that I can make sure I am working in the right place.
 8. As a waiter, I can see how managers of other restaurants treats their servers so that I know I am treated well.
 9. As a busboy, I should be able to see what other busboys are making in tips in other restaurants so that I can make sure I am working in the right place.
