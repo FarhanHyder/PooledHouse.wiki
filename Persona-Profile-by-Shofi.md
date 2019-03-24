@@ -5,12 +5,13 @@
 - Likes a fixed schedule
 - Do not like working overtime
 - Do not responds to on calls
-- Likes to work somewhere in Manhattan
+- Likes to work somewhere in Manhattan or close to his house
 ### Facts & Demographics
 - 35 years old man
 - Lives with his family of one daughter and his wife in Astoria, Queens, NY
 - Came to the USA as an immigrant decades ago
 - Works as a busboy in Soho in Balthazar
+- Makes about $800 per week
 - Decade of experience of working in restaurants as busboy, barista, and food runner
 ### Needs and Goals
 - Requires two days off: one on Friday to say his Friday prayer and on Sunday to give time to his family
