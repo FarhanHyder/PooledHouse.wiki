@@ -19,3 +19,4 @@
 - Prefers to Work in the Morning before he goes to attend community college
 - Prefers Indian Pakistani or Bangladeshi restaurants
 - Can't get reliable information about tips or bonus. Already changed his job multiple times after being deceived with false information about bonus and Tips.
+- As pay rate is lower, needs job where he can get higher tips.
