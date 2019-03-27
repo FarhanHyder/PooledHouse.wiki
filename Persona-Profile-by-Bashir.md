@@ -14,3 +14,8 @@
 - Recently started attending Queens Community College to study IT.
 - Earns abut $700 to $900 per week
 ### Needs and Goals
+- Actively searching for job with higher hourly wage and Tips with monthly bonus
+- Must be able to get 10 minutes break during his prayer Time
+- Prefers to Work in the Morning before he goes to attend community college
+- Prefers Indian Pakistani or Bangladeshi restaurants
+- Can't get reliable information about tips or bonus. Already changed his job multiple times after being deceived with false information about bonus and Tips.
