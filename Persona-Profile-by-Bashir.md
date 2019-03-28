@@ -1,5 +1,5 @@
 # Yusuf Aslam
-![Yusuf](https://github.com/ahamedbashir/randomFiles/blob/master/Waiter-Food-Server.jpg)
+![Yusuf](https://github.com/ahamedbashir/randomFiles/blob/master/Waiter.jpg)
 ### Behaviors
 - Religious Person
 - Hardworking Man
