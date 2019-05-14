@@ -25,6 +25,12 @@ Weekly Status Update (Presentation Slides)
 - [Week#5 [04/18/2019]](https://docs.google.com/presentation/d/1Tu-xkJoCUli80_j6hJPAI0zYjVwMtXwHm1fIDe262Ak/edit?usp=sharing)
     - [Recorded presentation](https://drive.google.com/file/d/1NtZLhDQRE3o1H4BuScs-B1A3bKpeSDH7/view?usp=sharing)
 - [Week#6 [05/02/2019]](https://docs.google.com/presentation/d/1j0WQnWhbOnQxdsDifZCThVIdPrY7RAv_OBqUzFk3Nk8/edit?usp=sharing)
+- [Week#7 [05/09/2019]](https://docs.google.com/presentation/d/18X1zXEc_U2eHVq0AB5X6ebvWnBdLnMlCFckhIpEMqmM/edit?usp=sharing)
+- [Week#8 [05/14/2019]](https://docs.google.com/presentation/d/1AN_cHy97Ly-ZWY4aKM90TqHJf4NbCO3dB1_QgtXGg6M/edit?usp=sharing)
+
+
+
+
 
 
 
